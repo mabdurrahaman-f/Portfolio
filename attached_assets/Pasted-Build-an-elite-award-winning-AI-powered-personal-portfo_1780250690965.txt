@@ -1,0 +1,212 @@
+Build an elite, award-winning AI-powered personal portfolio website for a Professional Digital Marketing Strategist.
+
+Name: [Your Name]
+
+GOAL:
+Create a futuristic, interactive, SaaS-style personal brand website that combines:
+- High-end portfolio website
+- Marketing analytics dashboard
+- AI assistant experience
+- Conversion-focused landing page
+
+This website must impress international clients and feel like a premium $10K+ agency-level product.
+
+TECH STACK:
+- Next.js 15 (App Router)
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- GSAP
+- Shadcn UI
+- Recharts (data visualization)
+- Three.js (light subtle effects)
+- Supabase (backend optional)
+
+DESIGN STYLE:
+- Ultra modern SaaS design
+- Dark + Light mode
+- Glassmorphism UI
+- Neon accent highlights
+- Clean spacing
+- Premium typography
+- Apple-level UI polish
+- Smooth animations
+- Mobile-first responsive design
+
+----------------------------------
+HERO SECTION (VERY IMPORTANT)
+----------------------------------
+Create a cinematic hero section with:
+
+- Animated headline:
+  "AI-Powered Digital Marketing That Scales Revenue, Not Just Traffic"
+
+- Subheadline:
+  "I help global businesses grow using SEO, Paid Ads, Funnels & Data-Driven Strategy."
+
+- Interactive elements:
+  - Live animated growth chart in background
+  - Floating KPI cards (ROAS, CTR, Conversion Rate)
+  - Cursor-reactive gradient background
+  - CTA buttons:
+    - "Book Strategy Call"
+    - "View Live Case Studies"
+
+----------------------------------
+AI MARKETING ASSISTANT SECTION
+----------------------------------
+Add an interactive AI feature:
+
+- "Ask My Marketing AI"
+- Users can ask:
+  - "How can I increase my sales?"
+  - "Why is my ad not converting?"
+  - "SEO strategy for my business?"
+
+- AI responds with pre-designed smart responses (mock AI UI)
+- Chat UI like ChatGPT style
+- Smooth typing animation
+
+----------------------------------
+LIVE MARKETING DASHBOARD (UNIQUE FEATURE)
+----------------------------------
+Create a simulated analytics dashboard:
+
+- Real-time style counters:
+  - Revenue Growth: +320%
+  - Ad ROI: 5.4x
+  - Leads Generated: 12,500+
+  - Conversion Rate: 8.7%
+
+- Graphs:
+  - Revenue growth chart
+  - Campaign performance chart
+  - Traffic sources pie chart
+
+Use animated charts with Recharts.
+
+----------------------------------
+ABOUT SECTION
+----------------------------------
+- Professional story
+- Experience timeline
+- Personal branding statement
+- High-end portrait layout
+
+----------------------------------
+SERVICES SECTION
+----------------------------------
+Display services as premium cards:
+
+- SEO Growth Strategy
+- Google Ads Campaign Management
+- Facebook/Instagram Ads
+- Funnel Optimization
+- Email Marketing Automation
+- Conversion Rate Optimization (CRO)
+- Brand Strategy
+
+Each card must have:
+- Hover animation
+- Icon
+- Short result-focused description
+
+----------------------------------
+CASE STUDIES SECTION (VERY IMPORTANT)
+----------------------------------
+Show real-world style case studies:
+
+Each case study includes:
+- Client name (or anonymized)
+- Problem → Strategy → Result format
+- Metrics:
+  - Revenue increase %
+  - ROAS improvement
+  - Lead growth
+- Before/After comparison UI
+- Animated stats counter
+
+----------------------------------
+SKILLS + TOOLS SECTION
+----------------------------------
+Show marketing stack:
+
+- Google Ads
+- Meta Ads Manager
+- Google Analytics
+- Google Tag Manager
+- SEMrush
+- Ahrefs
+- HubSpot
+- Mailchimp
+- Zapier
+- Looker Studio
+
+Display as interactive icons grid.
+
+----------------------------------
+TESTIMONIALS SECTION
+----------------------------------
+- Video-style testimonial cards
+- Sliding carousel
+- Client name, company, result highlight
+- Trust badges
+
+----------------------------------
+LEAD GENERATION SECTION
+----------------------------------
+High conversion contact system:
+
+- Booking calendar (Calendly style)
+- WhatsApp floating button
+- Email form with validation
+- “Get Free Marketing Audit” CTA
+
+----------------------------------
+BLOG SECTION (SEO POWER)
+----------------------------------
+- SEO optimized articles
+- Marketing insights
+- Growth hacks
+- AI marketing tips
+
+----------------------------------
+ANIMATIONS
+----------------------------------
+- GSAP scroll animations
+- Smooth page transitions
+- Parallax effects
+- Counter animations
+- Floating UI elements
+- Micro-interactions on hover
+- Loading skeletons
+
+----------------------------------
+MOBILE EXPERIENCE
+----------------------------------
+- Fully responsive
+- Mobile-first UI
+- Bottom sticky CTA
+- Touch-friendly dashboard
+- Optimized performance
+
+----------------------------------
+SEO REQUIREMENTS
+----------------------------------
+- 95+ Lighthouse score
+- Schema markup
+- OpenGraph ready
+- Fast loading
+- Clean URLs
+
+----------------------------------
+FINAL GOAL
+----------------------------------
+The website must feel like:
+
+- A premium marketing agency + personal brand + SaaS dashboard combined
+- Worthy of international clients paying $3,000–$20,000 per project
+- Unique, futuristic, and unforgettable
+- Not a normal portfolio — but a "Marketing Intelligence Platform"
+
+Make it visually stunning, highly interactive, and conversion-optimized.
