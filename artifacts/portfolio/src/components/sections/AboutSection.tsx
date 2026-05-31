@@ -19,19 +19,19 @@ export default function AboutSection() {
           viewport={{ once: true, margin: "-100px" }}
           className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"
         >
-          {/* Left: Image Placeholder */}
+          {/* Left: Profile Photo */}
           <div className="relative">
             <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-secondary/20 rounded-2xl blur-2xl" />
             <div className="relative aspect-[4/5] w-full max-w-md mx-auto rounded-2xl glass-panel overflow-hidden border border-card-border p-2">
-              <div className="w-full h-full rounded-xl bg-gradient-to-br from-card to-background flex flex-col items-center justify-center relative overflow-hidden">
-                {/* Decorative grid */}
-                <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: 'linear-gradient(currentColor 1px, transparent 1px), linear-gradient(90deg, currentColor 1px, transparent 1px)', backgroundSize: '30px 30px' }} />
-                
-                <div className="text-8xl font-serif font-bold bg-clip-text text-transparent bg-gradient-to-b from-foreground to-foreground/20">
-                  AM
-                </div>
-                <div className="mt-8 text-muted-foreground uppercase tracking-widest text-sm font-medium">
-                  Chief Strategist
+              <div className="w-full h-full rounded-xl overflow-hidden relative">
+                <img
+                  src="/profile.jpeg"
+                  alt="Md Abdur Rahaman"
+                  className="w-full h-full object-cover object-top"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-background/80 to-transparent p-4">
+                  <div className="text-foreground font-bold text-lg">Md Abdur Rahaman</div>
+                  <div className="text-muted-foreground text-sm uppercase tracking-widest">Digital Marketing Strategist</div>
                 </div>
               </div>
             </div>

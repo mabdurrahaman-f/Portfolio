@@ -25,9 +25,9 @@ export default function Navbar() {
       <div className="container mx-auto px-4 h-20 flex items-center justify-between">
         <div className="flex items-center gap-2">
           <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center font-serif font-bold text-lg text-primary-foreground">
-            AM
+            MR
           </div>
-          <span className="font-serif font-bold text-xl hidden sm:block">Alex Morgan</span>
+          <span className="font-serif font-bold text-xl hidden sm:block">Md Abdur Rahaman</span>
         </div>
 
         <nav className="hidden lg:flex items-center gap-6 text-sm font-medium text-muted-foreground">
@@ -52,9 +52,11 @@ export default function Navbar() {
           >
             {theme === "dark" ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
           </Button>
-          <Button onClick={(e) => handleNavClick(e as any, "contact")} className="bg-primary hover:bg-primary/90 text-primary-foreground">
-            Book a Call
-          </Button>
+          <a href="https://wa.me/8801970083926" target="_blank" rel="noopener noreferrer">
+            <Button className="bg-primary hover:bg-primary/90 text-primary-foreground">
+              Book a Call
+            </Button>
+          </a>
         </div>
       </div>
     </motion.header>

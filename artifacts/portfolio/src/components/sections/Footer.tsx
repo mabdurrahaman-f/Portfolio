@@ -11,9 +11,9 @@ export default function Footer() {
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-2 mb-6">
               <div className="w-8 h-8 rounded bg-gradient-to-br from-primary to-secondary flex items-center justify-center font-serif font-bold text-primary-foreground">
-                AM
+                MR
               </div>
-              <span className="font-serif font-bold text-xl">Alex Morgan</span>
+              <span className="font-serif font-bold text-xl">Md Abdur Rahaman</span>
             </div>
             <p className="text-muted-foreground max-w-sm">
               Elite digital marketing strategy for brands demanding measurable, scaleable revenue growth. 
@@ -50,7 +50,7 @@ export default function Footer() {
         </div>
         
         <div className="flex flex-col md:flex-row items-center justify-between text-sm text-muted-foreground">
-          <div>&copy; 2025 Alex Morgan. All rights reserved.</div>
+          <div>&copy; 2025 Md Abdur Rahaman. All rights reserved.</div>
           <div className="flex gap-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-foreground transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-foreground transition-colors">Terms of Service</a>
