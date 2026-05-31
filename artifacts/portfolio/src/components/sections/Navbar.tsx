@@ -24,8 +24,8 @@ export default function Navbar() {
     >
       <div className="container mx-auto px-4 h-20 flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center font-serif font-bold text-lg text-primary-foreground">
-            MR
+          <div className="w-10 h-10 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="/logo.png" alt="Logo" className="w-10 h-10 object-contain" />
           </div>
           <span className="font-serif font-bold text-xl hidden sm:block">Md Abdur Rahaman</span>
         </div>

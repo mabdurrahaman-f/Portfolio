@@ -10,8 +10,8 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12 border-b border-border/50 pb-12">
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-2 mb-6">
-              <div className="w-8 h-8 rounded bg-gradient-to-br from-primary to-secondary flex items-center justify-center font-serif font-bold text-primary-foreground">
-                MR
+              <div className="w-8 h-8 rounded overflow-hidden flex items-center justify-center">
+                <img src="/logo.png" alt="Logo" className="w-8 h-8 object-contain" />
               </div>
               <span className="font-serif font-bold text-xl">Md Abdur Rahaman</span>
             </div>
